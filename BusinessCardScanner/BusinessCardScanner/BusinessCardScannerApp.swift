@@ -1,0 +1,17 @@
+//
+//  BusinessCardScannerApp.swift
+//  BusinessCardScanner
+//
+//  Main app entry point
+//
+
+import SwiftUI
+
+@main
+struct BusinessCardScannerApp: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}
